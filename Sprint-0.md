@@ -49,7 +49,7 @@ As responsabilidades principais foram distribuídas da seguinte forma:
 | Cristiana Fagundes Gonçalves | Desenvolvimento Full Stack |
 | Diego Dias | Scrum Master, Web Design e Documentação |
 | Leonardo Flores Castanheiro da Silva | Desenvolvimento Full Stack |
-| Vinicius Rodenbush | Web Design e Documentação |
+| Vinícius Rodenbusch | Web Design e Documentação |
 
 A divisão não impede a colaboração entre os integrantes, podendo haver participação conjunta em atividades de desenvolvimento, modelagem, documentação e revisão.
 
