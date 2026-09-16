@@ -1,5 +1,3 @@
-# Sprint 0 — Visão Inicial do Produto
-
 ## Projeto
 
 **Uni4Read — Clube do Livro da Unisinos**
