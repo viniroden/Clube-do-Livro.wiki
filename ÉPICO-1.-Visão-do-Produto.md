@@ -1,5 +1,3 @@
-# ÉPICO 1. Visão do Produto
-
 ## Contexto
 
 O **Uni4Read** é uma plataforma social de leitura voltada aos alunos da Unisinos, desenvolvida com o objetivo de proporcionar um espaço específico para interação entre leitores e compartilhamento de experiências relacionadas à leitura.
