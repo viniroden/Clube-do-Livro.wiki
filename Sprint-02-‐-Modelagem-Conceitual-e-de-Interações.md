@@ -1,5 +1,3 @@
-# Sprint 02 — Modelagem Conceitual e de Interações
-
 ## Objetivo
 
 A Sprint 02 teve como objetivo representar a estrutura e o comportamento do sistema a partir das funcionalidades e necessidades identificadas na Sprint 01.
