@@ -1,5 +1,3 @@
-# Sprint 01 — Definição do Problema
-
 ## Objetivo
 
 A Sprint 01 teve como objetivo aprofundar a compreensão do problema identificado na Sprint 0, buscando entender os principais perfis de usuários, suas necessidades e os fluxos de interação esperados no **Uni4Read**.
